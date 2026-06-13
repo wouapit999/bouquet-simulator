@@ -1,0 +1,9 @@
+node_modules
+dist
+.DS_Store
+*.local
+.env*
+
+# accidental nested repo and build artifact
+bouquet-simulator/
+bouquet-simulator.zip
